@@ -1,5 +1,5 @@
 context:
-  version: "1.35.0"
+  version: "1.36.0"
 
 package:
   name: cloudvision
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/cloudvision/cloudvision-${{ version }}.tar.gz
-  sha256: ebc5b885956cdbcd90e8462b70a180ebdde60340e26ebb80151d7420c50d175c
+  sha256: bc72859f01aa7c093f03a7893a13b81c459e88075d4658faa01d7c3f43a56b19
 
 build:
   noarch: python
